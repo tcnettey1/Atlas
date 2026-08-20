@@ -1,0 +1,6 @@
+{
+  "name": "Project Atlas",
+  "description": "AI-powered global multi-vendor commerce super-app for shopping, food delivery, second-hand trading, product rentals, and price comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
